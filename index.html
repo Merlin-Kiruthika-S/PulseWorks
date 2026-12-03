@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bloom & Blossom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="page">
+
+    <nav>
+        <h2> Bloom & Blossom</h2>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Bouquets</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+
+        <div class="content">
+            <h1>Say It With Flowers</h1>
+
+            <p>
+                Beautiful flowers for your beautiful moments.
+                Make every occasion special with our handmade bouquets.
+            </p>
+
+            <button onclick="changeColor()">
+                Change Theme
+            </button>
+        </div>
+
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600"
+                 alt="Beautiful flower bouquet">
+        </div>
+
+    </section>
+
+    <script>
+        function changeColor() {
+            document.getElementById("page").style.backgroundColor =
+                "#fce4ec";
+        }
+    </script>
+
+</body>
+</html>
